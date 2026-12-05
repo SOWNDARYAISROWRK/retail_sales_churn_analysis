@@ -1,0 +1,3 @@
+# the raw dataset is large - download it from Kaggle instead of uploading
+data/*.csv
+data/*.zip
